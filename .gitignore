@@ -1,0 +1,44 @@
+# ---------------------------
+# Python cache / build stuff
+# ---------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ---------------------------
+# Virtual environments
+# ---------------------------
+venv/
+.venv/
+env/
+.env_*/
+*.venv/
+
+# ---------------------------
+# Environment & secrets
+# ---------------------------
+.env
+*.env
+.env.local
+.env.*.local
+
+# ---------------------------
+# Editor / OS files
+# ---------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ---------------------------
+# Logs / misc
+# ---------------------------
+*.log
