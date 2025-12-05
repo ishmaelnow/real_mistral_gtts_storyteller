@@ -42,3 +42,8 @@ Thumbs.db
 # Logs / misc
 # ---------------------------
 *.log
+
+# Audio outputs
+*.mp3
+*.wav
+
